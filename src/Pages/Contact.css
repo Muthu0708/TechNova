@@ -1,0 +1,72 @@
+.page{
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.overlay{
+    background: rgba(0,0,0,0.6);
+    color: white;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 800px;
+    width:90%;
+
+}
+.overlay h1{
+    font-size: 2.5rem;
+    color: #64ffda;
+    padding-top: 40px;
+}
+.contact-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 30px;
+}
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.1);
+    padding: 15px 25px;
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+.contact-item:hover{
+    background: rgba(255,255,255,0.2);
+}
+.contact-icon{
+    font-size: 24px;
+    color: #64ffda;
+}
+
+@media(max-width:104px){
+    .overlay{
+        max-width: 1.8rem;
+    }
+
+}
+@media(max-width:768px){
+    .overlay h1{
+        font-size: 1.8rem;
+
+    }
+    .overlay {
+        padding: 20px;
+    }
+    .contact-container{
+        flex-direction: column;
+        align-items: center;
+    }
+    
+}
+@media(max-width:480px){
+    .overlay h1{
+        font-size: 1.5rem;
+    }
+}

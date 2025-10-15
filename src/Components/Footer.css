@@ -1,0 +1,12 @@
+.footer{
+    background-color: #0a192f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+@media(max-width:768px){
+    .footer{
+        display: none;
+    }
+}
